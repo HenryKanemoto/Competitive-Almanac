@@ -1,6 +1,6 @@
 # Divine Lights
 
-Maratona SBC de Programação 2026 — Problem D
+Maratona SBC de Programação 2026 — Fase 2 — Problem D
 
 <p align="center">
   <a href="#english"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8-English-blue?style=for-the-badge" alt="English"></a>
